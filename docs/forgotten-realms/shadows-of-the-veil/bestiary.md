@@ -4,7 +4,7 @@
 
 *Monsters for Shadows of the Veil, a Forgotten Realms zombie-outbreak campaign for 5e, converted from my original 3.5e game. Built for a party of four to five characters running from level 6 to level 10.*
 
-> **Conversion note.** Every stat block here is a 5e build. The hunters are built on the SRD 5.1 ghoul and ghast, and the Veilwalker on the SRD 5.1 adult black dragon; the rest are new. The original game reskinned 3.5e monsters, mostly from *Libris Mortis*; none of that text carries over. Nothing here has been playtested at 5e.
+> **Conversion note.** Every stat block here is a 5e build. The hunters are built on the SRD 5.1 ghoul and ghast, and the Veilwalker on the SRD 5.1 adult black dragon; the rest are new. The original game reskinned 3.5e monsters, mostly from *Libris Mortis*; none of that text carries over.
 
 > **Design intent.** The common infected are fast, weak, and endless, and the special infected each break the party apart in a different way: dragging, pinning, riding, blinding, or calling the horde. In the campaign, the PCs are carriers of the Veil's curse. Like the survivors in the source material, they're immune to the plague they spread.
 
