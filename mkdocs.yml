@@ -111,6 +111,8 @@ nav:
         - Braenlok: monsters/braenlok.md
         - Drochnath: monsters/drochnath.md
         - Váttkorr: monsters/vattkorr.md
+      - Adventures:
+        - Loose Powder: adventures/loose-powder.md
       - Media: media.md
     - Dragonlance:
       - "Shadow of the Dragon Queen":
