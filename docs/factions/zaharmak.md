@@ -94,7 +94,7 @@ Zaharmak's people are scarred by rebellion, shaped by loss and fueled by anger. 
 
 ### Zaharmak Roles
 
-Roles within Zaharmak are often disorganized and chaotic with most members wearing many hats. Boomers, Torchers, Gunners, and Beaters often double as Watchers and Bigs and Plotters often act as Patchers. In the end, they are a disorganized faction of zealots, desperate workers, and disillusioned rebels.
+Roles within Zaharmak are often disorganized and chaotic with most members wearing many hats. Boomers, Torchers, Bangers, and Beaters often double as Watchers and Bigs and Plotters often act as Patchers. In the end, they are a disorganized faction of zealots, desperate workers, and disillusioned rebels.
 
 <div class="hanging-indent" markdown="1">
 
