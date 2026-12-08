@@ -4,7 +4,7 @@ For how NPC firearms work, see [NPC Firearms](../index.md#npc-firearms).
 
 ## General
 
-<div class="block-row" markdown="1">
+<div class="statblock-columns" markdown="1">
 
 <section id="peace-officer" class="statblock statblock--narrow" aria-label="Peace Officer stat block">
 <header class="statblock__header">
@@ -145,10 +145,6 @@ For how NPC firearms work, see [NPC Firearms](../index.md#npc-firearms).
 </div>
 </div>
 </section>
-
-</div>
-
-<div class="block-row" markdown="1">
 
 <section id="scrounger" class="statblock statblock--narrow" aria-label="Scrounger stat block">
 <header class="statblock__header">
@@ -395,8 +391,6 @@ For how NPC firearms work, see [NPC Firearms](../index.md#npc-firearms).
 
 ## Regional
 
-<div class="block-row" markdown="1">
-
 <article class="statblock-lore" markdown="1">
 
 ### Plague Warden
@@ -406,6 +400,8 @@ Plague Wardens enforce quarantine in Bellegrad, the capital of [Bethune](../../g
 Reapers keep order in Kizar Korath, in [Korath](../../gazetteer/oskara/korath.md).
 
 </article>
+
+<div class="statblock-columns" markdown="1">
 
 <section id="plague-warden" class="statblock statblock--narrow" aria-label="Plague Warden stat block">
 <header class="statblock__header">
