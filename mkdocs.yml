@@ -24,6 +24,9 @@ theme:
     - content.code.copy
     - content.tooltips
 
+hooks:
+  - hooks/statblock_toc.py
+
 markdown_extensions:
   - admonition
   - pymdownx.details
@@ -111,6 +114,10 @@ nav:
         - Braenlok: monsters/braenlok.md
         - Drochnath: monsters/drochnath.md
         - Váttkorr: monsters/vattkorr.md
+        - NPCs:
+          - Common NPCs: monsters/general/common-npcs.md
+          - Mustring Operatives: monsters/factions/mustring.md
+          - Zaharmak Operatives: monsters/factions/zaharmak.md
       - Adventures:
         - Loose Powder: adventures/loose-powder.md
       - Media: media.md
