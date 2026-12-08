@@ -368,13 +368,13 @@ The next logical steps for the players would be to:
 
 ## 1.4 Water Refill Station
 
-*(Note: At Water Refill Station 3, the crime scene, PCs find physical evidence of the ambush and the wagon's westward escape route towards the Logging Road. Scavvers can corroborate details about the suspicious nature of the attack and the wagon's direction.)*
+*(Note: At Water Refill Station 3, the crime scene, PCs find physical evidence of the ambush and the wagon's westward escape route towards the Logging Road. [Scroungers](../monsters/general/common-npcs.md#scrounger) can corroborate details about the suspicious nature of the attack and the wagon's direction.)*
 
 When the players arrive at the Water Refill Station, read or paraphrase the following:
 
 > *You make your way down the tracks for some distance beyond the edge of Ibunor's sprawl, the sparse thickets and shrubs give way to larger denser patches of woodlands. Finally, you make out a water tower and its accompanying windmill rising ahead. Rails stretch in both directions, disappearing into the thick forest that hugs the tracks.*
 
-### The Scavvers
+### The Scroungers
 
 As the players approach the water tower, they may notice figures ahead.
 
@@ -384,50 +384,50 @@ If any character has at least a 13 Passive Perception, read or paraphrase the fo
 
 ### Stealth
 
-If individual characters or the group decide to sneak, they must succeed on a **DC 14 Dexterity (Stealth) check** to avoid notice. The Scavvers are jumpy and on alert. If the party waits for a while, while nearby, they may be able to overhear some of the following snippets as the Scavvers move throughout the area over the next half hour:
+If individual characters or the group decide to sneak, they must succeed on a **DC 14 Dexterity (Stealth) check** to avoid notice. The Scroungers are jumpy and on alert. If the party waits for a while, while nearby, they may be able to overhear some of the following snippets as the Scroungers move throughout the area over the next half hour:
 
 **Perception**
 
 - (DC 10) "Ain't a damn thing here! This weren't no Zar'mak attack."
-- (DC 12) "See this? Someone got beaned here good." – One scavver points to blood on the ground near the tracks.
+- (DC 12) "See this? Someone got beaned here good." – One scrounger points to blood on the ground near the tracks.
 - (DC 14) "Someone hauled out of here on the Logging Road going west. Took a lot with them."
 - (DC 16) "Tracks over here, into the brush, looks like they were waiting on the train."
 
 ### Noticed
 
-If the Scavvers notice the party, either through a failed Stealth or Perception, read or paraphrase the following:
+If the Scroungers notice the party, either through a failed Stealth or Perception, read or paraphrase the following:
 
 > *With a start, the figures look up, laying eyes on you. Several of them pull rusty pistols out and point them in your direction while others hold other crude instruments. One of them steps forward: "You…you back off! This is our spot!"*
 
 ### Resolution Options
 
-The Scavvers are at the refill station because they heard about the "Zaharmak Attack" and thought there would be scraps left behind. They are not heroes or warriors. They are there for scraps they can sell and nothing else. They don't want to die, but they are used to defending their "claim." So, while they are not easily intimidated, sustained physical violence will send them running. Play out this scenario based on player actions:
+The Scroungers are at the refill station because they heard about the "Zaharmak Attack" and thought there would be scraps left behind. They are not heroes or warriors. They are there for scraps they can sell and nothing else. They don't want to die, but they are used to defending their "claim." So, while they are not easily intimidated, sustained physical violence will send them running. Play out this scenario based on player actions:
 
 !!! tip "Balance Guidelines"
 
-    Use 3 Scavvers for a standard party (4 PCs) at Level 3. Increase to 4 Scavvers for Level 4/5 parties or larger groups (5+ PCs). Consider using 5 Scavvers only for larger parties at Level 4/5 or if the party is particularly well-equipped.
+    Use 3 Scroungers for a standard party (4 PCs) at Level 3. Increase to 4 Scroungers for Level 4/5 parties or larger groups (5+ PCs). Consider using 5 Scroungers only for larger parties at Level 4/5 or if the party is particularly well-equipped.
 
 **Players attack:**
 
-- The Scavvers fight defensively
+- The Scroungers fight defensively
 - After losing 1-2 members, the rest attempt to flee
 
 ***Intimidation***
 
-- **Failure:** Scavvers feel threatened and will attack, but after losing 1-2 members, will attempt to flee
+- **Failure:** Scroungers feel threatened and will attack, but after losing 1-2 members, will attempt to flee
 - **Success (DC 15):** "Don't shoot! We're just looking for scraps!" They'll share what little they know if pressed
 
 ***Persuasion***
 
 - **Failure:** Weapons stay up. "Just clear out! We were here first!"
-- **Success – Have not mentioned being affiliated with Colderyn – (DC 12):** The scavvers cautiously lower their weapons. "You ain't with Colderyn? Thought you might be cleanup crew."
+- **Success – Have not mentioned being affiliated with Colderyn – (DC 12):** The scroungers cautiously lower their weapons. "You ain't with Colderyn? Thought you might be cleanup crew."
 - **Success – Mentioned Colderyn – (DC 15):** Weapons drop to their side. "Fine, dammit, there ain't nothing here anyway. Make it worth our while, and we'll tell you what we found." (They will accept almost any amount of coin).
 
-Depending on the specific nature of any Persuasion, Deception, or Intimidation attempts by the party, responses may vary. Ultimately, the Scavvers found some information, but this depends on how soon they were interrupted and how successful the party was in their checks. At your discretion, DC 12 to 15 is required to elicit positive responses from them, and if tensions get too high, the Scavvers will attack.
+Depending on the specific nature of any Persuasion, Deception, or Intimidation attempts by the party, responses may vary. Ultimately, the Scroungers found some information, but this depends on how soon they were interrupted and how successful the party was in their checks. At your discretion, DC 12 to 15 is required to elicit positive responses from them, and if tensions get too high, the Scroungers will attack.
 
-### Scavver information (Interrupted)
+### Scrounger information (Interrupted)
 
-If the players immediately approached the Scavvers or were discovered in their Stealth attempt early, they have the following information:
+If the players immediately approached the Scroungers or were discovered in their Stealth attempt early, they have the following information:
 
 ***Why are you here?***  
 *"We heard something went down here – Zaharmak attack. They usually leave a mess and we thought there might be valuables."*
@@ -441,9 +441,9 @@ If the players immediately approached the Scavvers or were discovered in their S
 ***Find anything else?***  
 *"Someone got hit upside the head over by the tracks. Blood and scuff marks all over the place."*
 
-### Scavver information (Not Interrupted)
+### Scrounger information (Not Interrupted)
 
-If the players observed the Scavvers from a distance or succeeded in their Stealth attempt and allowed the Scavvers to poke around for a while, they have the following information:
+If the players observed the Scroungers from a distance or succeeded in their Stealth attempt and allowed the Scroungers to poke around for a while, they have the following information:
 
 ***Have you found valuables?***  
 *"Whatever was here got dragged off up the old Logging Road."*
@@ -483,7 +483,7 @@ By the end of this encounter, the players may have gathered the following:
 
 - Physical evidence of the ambush at the water station, including blood drops and scuff marks.
 - Wagon tracks leading west away from the station and down the old Logging Road.
-- Corroboration from Scavvers that the attack was uncharacteristic of Zaharmak and that a wagon was taken west on the Logging Road.
+- Corroboration from Scroungers that the attack was uncharacteristic of Zaharmak and that a wagon was taken west on the Logging Road.
 
 The next logical step is to proceed with [1.5](#15-zaharmak-worker-camp) and follow the wagon tracks west down the old Logging Road.
 
@@ -507,7 +507,7 @@ Read or paraphrase the following after the PCs take a moment to try and assess:
 
 ### Resolution Options
 
-These 2-3 Watchers and 1 Beater are jumpy and spoiling for a fight due to camp tensions and suspicion of outsiders. They react strongly to perceived threats, especially anything related to Colderyn. However, Big Ared Thom will intervene swiftly to try and put an end to the confrontation, attempting to prevent any combat from escalating beyond a brief skirmish.
+These 2-3 [Watchers](../monsters/factions/zaharmak.md#watcher) and 1 [Beater](../monsters/factions/zaharmak.md#beater) are jumpy and spoiling for a fight due to camp tensions and suspicion of outsiders. They react strongly to perceived threats, especially anything related to Colderyn. However, Big Ared Thom will intervene swiftly to try and put an end to the confrontation, attempting to prevent any combat from escalating beyond a brief skirmish.
 
 Play out the initial interaction based on the players' actions:
 
@@ -579,7 +579,7 @@ If any of the Zaharmak agents fell in combat, Ared will call for his Patcher, Ve
 
 The goal is to discourage combat. Insight checks or Ared's demeanor should make it clear that he is a relatively reasonable man who is trying to avoid bloodshed while keeping his overly eager radicals under control. He will try to send the PCs away if they try to intimidate him or his people.
 
-If the PCs insist on combat, 2 watchers and 1 beater will join at the beginning of each round for the next 5 rounds. Ared Thom acts as a Beater with max hit points and a 21 Strength.
+If the PCs insist on combat, 2 watchers and 1 beater will join at the beginning of each round for the next 5 rounds. Ared Thom acts as a [Beater](../monsters/factions/zaharmak.md#beater) with max hit points and a 21 Strength.
 
 If the PCs surrender, Ared will send them away. If they fight to the end, the Zaharmak are not interested in killing. They will bundle them up and drop them back at the Refill Station, robbing the PCs of any coins and weapons.
 
@@ -680,7 +680,7 @@ If the players get close enough to see the road ahead, read or paraphrase the fo
 
 ### Stealth
 
-If individual characters or the group decide to sneak, they must succeed on a **DC 14 Dexterity (Stealth) check** to avoid notice. The Mustring Fencekeepers expect they are alone this far out, so any noise out of the ordinary will alert them. If the party waits for a while, while nearby, they may be able to overhear some of the following snippets as the Fencekeepers continue to move down the road, concealing tracks:
+If individual characters or the group decide to sneak, they must succeed on a **DC 14 Dexterity (Stealth) check** to avoid notice. The Mustring [Fencekeepers](../monsters/factions/mustring.md#fencekeeper) expect they are alone this far out, so any noise out of the ordinary will alert them. If the party waits for a while, while nearby, they may be able to overhear some of the following snippets as the Fencekeepers continue to move down the road, concealing tracks:
 
 **Perception**
 
@@ -919,6 +919,10 @@ When the players are able to see into the mill, read or paraphrase the following
 
 > *The interior smells of damp wood, mold, and gun oil. Lanterns hung on rusty hooks cast long, dancing shadows across stacks of old crates, decaying pulleys, and abandoned milling equipment, creating a cluttered, maze-like environment. In the center of the main floor sit six large barrels covered by an oiled canvas bearing Colderyn symbols in the back of a wagon – the stolen powder. Two horses with feed bags are hobbled nearby. There are six people visible, three near the main entrance, two near the powder, and one more sitting with his heels up to the side.*
 
+!!! note "GM Note"
+
+    This description matches the Level 3 group in the Balance Guidelines below. For larger groups, adjust the number of people and spread the extras around the room.
+
 If the players push through the loading bay door, also read or paraphrase the following:
 
 > *Instantly, the three near the entrance spin towards you, drawing pistols and clubs. The two positioned deeper in the room move defensively near the central barrels. The last man – short, wiry, a jagged burn scar pulling at his jawline, clad in a worn leather duster – springs to his feet, [blunderbuss](../equipment/firearms.md) in hand.*
@@ -940,7 +944,11 @@ Depending on how the PCs approach the encounter, they may never speak to Iwan, c
 - If Iwan has less than 15 Hit Points remaining at the start of his turn, he will attempt to bargain/flee.
 - If Iwan dies, the other Mustring agents would prefer to escape with their lives if possible. If the PCs refuse to talk, they will flee.
 
-**Enemies:** Iwan Farlen and five Mustring agents, plus any Fencekeepers who escaped the Logging Road. Stat blocks and balance guidelines are coming soon.
+**Enemies:** Iwan Farlen (plays as a Mustring [Thresher](../monsters/factions/mustring.md#thresher), CR 4), 3 x Mustring [Fencekeepers](../monsters/factions/mustring.md#fencekeeper) (CR ¼), 2 x Mustring [Shearers](../monsters/factions/mustring.md#shearer) (CR 1)
+
+!!! tip "Balance Guidelines"
+
+    Use Iwan (Thresher), 3 Fencekeepers, and 2 Shearers for a standard party (4 PCs) at Level 3. Increase to 4 Fencekeepers and 3 Shearers for Level 4 parties or larger groups (5+ PCs). For Level 5 parties, also add a second Thresher. Any Fencekeepers who escaped the Logging Road encounter are here as lookouts and are in addition to these numbers.
 
 ***Tactics:***  
 Iwan will try to discourage firearms due to the black powder; however, he will use his blunderbuss, facing away from the wagon. He will direct his underlings to target the most dangerous of the PCs (whoever is doing the most damage, or whoever is recklessly firing weapons near/toward the black powder).
