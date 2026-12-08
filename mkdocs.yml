@@ -24,6 +24,9 @@ theme:
     - content.code.copy
     - content.tooltips
 
+hooks:
+  - hooks/statblock_toc.py
+
 markdown_extensions:
   - admonition
   - pymdownx.details

@@ -4,7 +4,7 @@
 
 <article class="statblock-lore" markdown="1">
 
-For the faction's history, structure, and adventure hooks, see the [Zaharmak faction page](../../factions/zaharmak.md).
+For the faction's history, structure, and adventure hooks, see the [Zaharmak faction page](../../factions/zaharmak.md). For how NPC firearms work, see [NPC Firearms](../index.md#npc-firearms).
 
 </article>
 

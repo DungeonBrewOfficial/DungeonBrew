@@ -4,7 +4,7 @@
 
 <article class="statblock-lore" markdown="1">
 
-For the syndicate's history, structure, and adventure hooks, see the [Mustring faction page](../../factions/mustring.md).
+For the syndicate's history, structure, and adventure hooks, see the [Mustring faction page](../../factions/mustring.md). For how NPC firearms work, see [NPC Firearms](../index.md#npc-firearms).
 
 </article>
 

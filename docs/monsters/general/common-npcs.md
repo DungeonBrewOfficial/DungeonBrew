@@ -1,5 +1,7 @@
 # Common NPCs
 
+For how NPC firearms work, see [NPC Firearms](../index.md#npc-firearms).
+
 ## General
 
 <div class="block-row" markdown="1">
