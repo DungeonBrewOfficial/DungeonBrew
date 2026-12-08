@@ -1,12 +1,8 @@
 # Mustring Operatives
 
-<div class="block-row" markdown="1">
-
-<article class="statblock-lore" markdown="1">
-
 For the syndicate's history, structure, and adventure hooks, see the [Mustring faction page](../../factions/mustring.md). For how NPC firearms work, see [NPC Firearms](../index.md#npc-firearms).
 
-</article>
+<div class="statblock-columns" markdown="1">
 
 <section id="fencekeeper" class="statblock statblock--narrow" aria-label="Mustring Fencekeeper stat block">
 <header class="statblock__header">
@@ -155,10 +151,6 @@ For the syndicate's history, structure, and adventure hooks, see the [Mustring f
 </div>
 </div>
 </section>
-
-</div>
-
-<div class="block-row" markdown="1">
 
 <section id="thresher" class="statblock statblock--narrow" aria-label="Mustring Thresher stat block">
 <header class="statblock__header">
@@ -327,10 +319,6 @@ For the syndicate's history, structure, and adventure hooks, see the [Mustring f
 </div>
 </div>
 </section>
-
-</div>
-
-<div class="block-row" markdown="1">
 
 <section id="taskmaster" class="statblock statblock--narrow" aria-label="Mustring Taskmaster stat block">
 <header class="statblock__header">

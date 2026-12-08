@@ -348,6 +348,21 @@
   margin: 0;
 }
 
+/* ---------- Column layout (NPC pages) ----------
+   Stat blocks flow down as many columns as fit, so short blocks tuck
+   under each other instead of leaving gaps. */
+.statblock-columns {
+  column-width: 400px;
+  column-gap: 16px;
+  margin: 0.5rem 0 1rem;
+}
+.statblock-columns .statblock {
+  break-inside: avoid;
+  max-width: none;
+  margin: 0 0 16px;
+}
+.statblock-columns .statblock:first-child { margin-top: 0; }
+
 /* ---------- Responsive ---------- */
 @media (max-width: 720px) {
   .statblock {

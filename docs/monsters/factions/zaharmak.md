@@ -1,12 +1,8 @@
 # Zaharmak Operatives
 
-<div class="block-row" markdown="1">
-
-<article class="statblock-lore" markdown="1">
-
 For the faction's history, structure, and adventure hooks, see the [Zaharmak faction page](../../factions/zaharmak.md). For how NPC firearms work, see [NPC Firearms](../index.md#npc-firearms).
 
-</article>
+<div class="statblock-columns" markdown="1">
 
 <section id="watcher" class="statblock statblock--narrow" aria-label="Zaharmak Watcher stat block">
 <header class="statblock__header">
@@ -175,10 +171,6 @@ For the faction's history, structure, and adventure hooks, see the [Zaharmak fac
 </div>
 </div>
 </section>
-
-</div>
-
-<div class="block-row" markdown="1">
 
 <section id="beater" class="statblock statblock--narrow" aria-label="Zaharmak Beater stat block">
 <header class="statblock__header">
