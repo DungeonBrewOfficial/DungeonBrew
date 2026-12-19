@@ -23,15 +23,18 @@ A Primordial wants what its force does: fire spreads and consumes, stone holds a
 
 | Creature | Kingdom | Element | Tier | Rank | Division | Mastery |
 |:---|:---|:---|:---:|:---|:---:|:---|
+| Aella | Autochthon | Sky | 2 | Minion | 2 | Untrained (2) |
 | Fire Elemental | Autochthon | Fire | 2 | Adept | 3 | Basic (3) |
 | Living Stone | Autochthon | Stone | 2 | Adept | 3 | Basic (3) |
 | Ember Sprite | Autochthon | Fire | 3 | Minion | 3 | Basic (3) |
 | Earth Guardian | Autochthon | Stone | 3 | Champion | 6 | Skilled (4) |
 | Ogre | Behemoth | Stone | 3 | Champion | 6 | Skilled (4) |
+| Thuella | Autochthon | Sky | 3 | Champion | 6 | Skilled (4) |
 | Bergrisar | Behemoth | Stone | 3 | Epic | 8 | Expert (5) |
 | Ettin | Behemoth | Stone | 3 | Epic | 8 | Expert (5) |
 | Inferno | Autochthon | Fire | 3 | Epic | 8 | Expert (5) |
 | Undine | Autochthon | Sea | 3 | Epic | 8 | Expert (5) |
+| Dira | Autochthon | Sky | 4 | Master | 8 | Expert (5) |
 
 ---
 
@@ -303,6 +306,157 @@ A massive animated statue or stone construct, 8-10 feet tall and built like a wa
 
 ---
 
+## Storm-Winds: Autochthon (Sky)
+
+### Aella (Tier 2 Minion)
+
+*Division 2, Tier 2, Minion. ½ Primordial Autochthon (Sky).*
+
+The whirlwinds: winged shapes in a squall that rises out of a clear sky, too many and too quick to count. They come ahead of something larger and fill the air with wind, grit, and tearing claws.
+
+| Stat | Value |
+|:---|:---|
+| Attack | 1d2 (Talons, Fast) Cutting |
+| Health | 1 |
+| Resistance | 2 (all mundane) |
+| Physical / Mental | d2 / d2 |
+| Trials | 1d2 + 1d3 |
+| Mastery | Untrained (2) |
+| Defense | 1d2 + 2 + 1 (½sq) |
+| AP | 2 |
+| Speed | 8 (40 ft) fly |
+| Footprint | ½ sq |
+| Reach | 5 ft |
+
+<span id="passive_6"></span>**Passive:**
+
+<span id="autochthon_6"></span>***Autochthon (Sky)*** *(Classification, no slot).* Immune to Sky damage. Impotence on trials vs Stone damage. Connected to Sky magic.
+
+| Group | Heads | Health | Attack | Defense | Mob DC |
+|:---|:---:|:---:|:---:|:---:|:---:|
+| Cluster | 6 | 6 | 6d2 | 6d2 + 3 | 4 |
+| Brood | 12 | 12 | 12d2 | 12d2 + 3 | 6 |
+| Swarm | 16 | 16 | 16d2 | 16d2 + 3 | 8 |
+
+<span id="mob_1"></span>**Mob:**
+
+<span id="squall"></span>***Squall*** *(Mob, no slot).* Within 30 feet of the mob, the wind is Strong Wind: ranged attacks into or within it have their Aiming Trial DC increased by 2, Perception trials that rely on hearing have Impotence, non-magical flames go out, and flying without magic is nearly impossible for anything but the storm's own.
+
+<span id="behavior_4"></span>**Behavior:** The flock arrives first and spreads wide. It tears at whoever is closest and keeps the party busy, deaf, and turned around while something larger does what it came to do.
+
+---
+
+### Thuella (Tier 3 Champion)
+
+*Division 6, Tier 3, Champion. 2×1 Primordial Autochthon (Sky).*
+
+A storm-wind with a woman's face and a raptor's talons, swift as the gust it rides. It is sent for one person, and it comes for that person and no other. Those it takes vanish into the wind and are not seen again.
+
+<span id="what-the-stories-say"></span>**What the stories say.** Primordial Lore can turn up these stories. Which of them are true is the GM's choice.
+
+- <span id="success"></span>**Success:** It is a Thuella, a storm-wind of the old sky. It comes for one person, and those it takes are not seen again.
+- <span id="success-by-2"></span>**Success by 2:** One story, which the GM chooses and may make different for each PC:
+    - *It does not choose whom it takes. Something sends it.*
+    - *The taken are carried to whatever sent for them, to serve or to answer.*
+    - *Where its flock gathers, a squall rises out of a clear sky.*
+- <span id="success-by-4"></span>**Success by 4:** All three.
+
+<span id="for-the-gm"></span>**For the GM:** Who sends the Thuella, for whom, and where it carries them are the GM's choice. Settle them before play.
+
+<span id="attributes_5"></span>**Attributes:**
+
+| STR | AGI | PHY | END | INT | WIS | CHA | PER |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| 20 (T5, d8) | 25 (T6, d10) | 15 (T4, d6) | 15 (T4, d6) | 6 (T2, d3) | 10 (T3, d4) | 6 (T2, d3) | 15 (T4, d6) |
+
+| Stat | Value |
+|:---|:---|
+| Attack (Talons, Fast) | d10 (DTD) + d8 (STR) + 2 (2sq) Piercing. Exploding. (Attribute: STR) |
+| Health | 15 + 6d6 + d10 (DTD) + 2d6 (2sq) = 15 + 8d6 + d10 (~49) |
+| Resistance | Budget 60: Cut 6, Cleave 6, Crush 8, Pierce 6, Puncture 6, Fire 5, Sea 6, Primal 5, Void 4, Sacred 4, Profane 4, Stone 0 |
+| Trials | 1d6 + Attribute TD |
+| Mastery | Skilled (4) |
+| Defense | d10 (DTD) + d10 (AGI) + applicable resistance. (Attribute: AGI) |
+| AP | 3 (max 2 attacks) |
+| Speed | 15 (75 ft) fly; 5 (25 ft) land |
+| Footprint | 2×1 (2 sq) |
+| Reach | 5 ft |
+
+<span id="senses"></span>**Senses:** Keen sight.
+
+<span id="passive_7"></span>**Passive:**
+
+<span id="autochthon_7"></span>***Autochthon (Sky)*** *(Classification, no slot).* Immune to Sky damage. Impotence on trials vs Stone damage. Connected to Sky magic.
+
+<span id="abilities_4"></span>**Abilities:**
+
+<span id="seize"></span>***Seize*** *(1 AP, Action [Fast]. Ability slot 1).* Targets a creature no larger than Middling within the Thuella's reach. The target must succeed on a STR trial [7] or advance [Restricted](../core/conditions.md#restricted "Strength trial to resist. Grappling, binding, entanglement, or physical constraint. Tiers compound. T1 — Grappled: Cannot move. Penalty -1 to physical rolls. T2 — Pinned: Cannot move. Penalty -2 to physical rolls. Inferiority on attack and defense rolls. T3 — Restrained: Cannot move or take any actions except attempts to resist. Considered Helpless. Can maintain concentration. Can cast spells without somatic components (+1 magan).") by 1 tier, and the Thuella holds it. The Thuella can use Seize on a creature it already holds to advance its Restricted by another tier. While held, the creature's Restricted does not deteriorate. Once per turn, the held creature can spend 1 AP on a STR trial [7] to break the hold; on a success, the hold drops by 1 tier. An adjacent ally can spend 1 AP on its own turn to make the same trial for it. While holding a creature, the Thuella cannot make Talons attacks. The hold ends if the Thuella dies, goes [Catatonic](../core/conditions.md#catatonic "Cannot cast spells, cannot speak, cannot concentrate (automatically loses active concentration). Auto-fail mental attribute trials. Physical body unaffected."), or is no longer part of the encounter.
+
+<span id="carry-off"></span>***Carry Off*** *(1 AP, Movement [Fast]. Ability slot 2).* Only against a creature the Thuella has held since the start of its turn. The Thuella flies up to its speed with the creature, no higher than 20 feet; this movement does not provoke Reprisal Attacks. While the Thuella carries a creature above the ground, when it takes health damage, it must succeed on a STR trial [7] or drop the creature.
+
+<span id="gust"></span>***Gust*** *(1 AP, Reaction. Ability slot 3).* When a creature attacks the Thuella, before the attack is rolled, the Thuella turns the wind against it: the attack has Impotence.
+
+<span id="behavior_5"></span>**Behavior:** The Thuella comes for the one it was sent for and ignores everyone else unless they stand in its way. It strikes from inside the flock's squall, seizes its quarry, and goes. If its quarry is torn from it, it circles and tries again; if it is driven off, it may return when the GM chooses.
+
+---
+
+### Dira (Tier 4 Master)
+
+*Division 8, Tier 4, Master. 1×1 Primordial Autochthon (Sky).*
+
+The Dira is an old power of the sky that enforces the nature of things. When a creature has taken on something that is not its own by nature, the Dira rights the imbalance.
+
+<span id="what-the-stories-say_1"></span>**What the stories say.** Primordial Lore can turn up these stories. Which of them are true is the GM's choice.
+
+- <span id="success_1"></span>**Success:** She is a Dira, a sky-born enforcer of the nature of things. Her harpies take what she sends them for.
+- <span id="success-by-2_1"></span>**Success by 2:** One story, which the GM chooses and may make different for each PC:
+    - *A hero's horse was given a human voice for a single moment, so that it could warn its rider that he would soon die. Horses were never meant to speak, so the Dira took the voice away.*
+    - *The orphaned daughters of a thief were raised by powers far above them and given gifts no thief's daughter is born to. The Dira sent her harpies, and they carried the girls off to serve her.*
+    - *A seer told mortals things that only the powers above were meant to know. He had taken knowledge that was not his, so the Dira's harpies took every meal set before him, and he starved.*
+    - *Even the sun would answer to the Dira if it left its course.*
+- <span id="success-by-4_1"></span>**Success by 4:** All of them.
+
+<span id="for-the-gm_1"></span>**For the GM:** Whether a creature has taken on something that is not its own by nature, and what the Dira can undo once it is brought to her, are the GM's choice. In a fight, her power is Return. Beyond the fight, she may undo whatever the GM rules was never a creature's own, even what no spell can end.
+
+<span id="attributes_6"></span>**Attributes:**
+
+| STR | AGI | PHY | END | INT | WIS | CHA | PER |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| 10 (T3, d4) | 20 (T5, d8) | 15 (T4, d6) | 15 (T4, d6) | 15 (T4, d6) | 25 (T6, d10) | 15 (T4, d6) | 25 (T6, d10) |
+
+| Stat | Value |
+|:---|:---|
+| Attack (Talons, Fast) | 2d6 (DTD) + d6 (PHY) Cutting. Exploding. (Attribute: PHY) |
+| Health | 15 + 8d6 + 2d6 (DTD) = 15 + 10d6 (~50) |
+| Resistance | Budget 100: Cut 12, Cleave 12, Crush 12, Pierce 12, Puncture 12, Fire 8, Sea 8, Primal 8, Void 8, Sacred 4, Profane 4, Stone 0 |
+| Trials | 1d8 + Attribute TD |
+| Mastery | Expert (5) |
+| Defense | 2d6 (DTD) + d8 (AGI) + applicable resistance. (Attribute: AGI) |
+| AP | 3 (max 2 attacks) |
+| Speed | 12 (60 ft) fly; 8 (40 ft) land |
+| Footprint | 1×1 (1 sq) |
+| Reach | 5 ft |
+
+<span id="senses_1"></span>**Senses:** Keen sight. She perceives every transmutation and enchantment on a creature she can see *(no slot)*.
+
+<span id="passive_8"></span>**Passive:**
+
+<span id="autochthon_8"></span>***Autochthon (Sky)*** *(Classification, no slot).* Immune to Sky damage. Impotence on trials vs Stone damage. Connected to Sky magic.
+
+<span id="abilities_5"></span>**Abilities:**
+
+<span id="return"></span>***Return*** *(2 AP, Action. Ability slot 1).* The Dira looks at one creature within 60 feet that she can see. The creature must succeed on a WIS trial [9], or every transmutation and enchantment on it that has a duration ends.
+
+<span id="the-sending"></span>***The Sending*** *(2 AP, Action. Ability slot 2).* The Dira names a creature she can see. Until the end of the encounter, or until she names another, it has Impotence on trials to resist [Restricted](../core/conditions.md#restricted "Strength trial to resist. Grappling, binding, entanglement, or physical constraint. Tiers compound. T1 — Grappled: Cannot move. Penalty -1 to physical rolls. T2 — Pinned: Cannot move. Penalty -2 to physical rolls. Inferiority on attack and defense rolls. T3 — Restrained: Cannot move or take any actions except attempts to resist. Considered Helpless. Can maintain concentration. Can cast spells without somatic components (+1 magan).") and to break free of a hold.
+
+<span id="the-storm-closes"></span>***The Storm Closes*** *(2 AP, Action. Ability slot 3). Once per encounter.* Choose a creature the Dira can see. For the rest of the encounter, when one of her allies advances its [Restricted](../core/conditions.md#restricted "Strength trial to resist. Grappling, binding, entanglement, or physical constraint. Tiers compound. T1 — Grappled: Cannot move. Penalty -1 to physical rolls. T2 — Pinned: Cannot move. Penalty -2 to physical rolls. Inferiority on attack and defense rolls. T3 — Restrained: Cannot move or take any actions except attempts to resist. Considered Helpless. Can maintain concentration. Can cast spells without somatic components (+1 magan)."), it advances by 2 tiers instead of 1, and her allies' attacks against it have Superiority. This ends if the Dira dies, goes [Catatonic](../core/conditions.md#catatonic "Cannot cast spells, cannot speak, cannot concentrate (automatically loses active concentration). Auto-fail mental attribute trials. Physical body unaffected."), or is no longer part of the encounter.
+
+<span id="reciprocity"></span>***Reciprocity*** *(1 AP, Reaction. Ability slot 4).* When a creature applies a negative condition to the Dira, it must succeed on a trial against the same condition, using the same attribute and DC, or advance that condition by the same number of tiers.
+
+<span id="behavior_6"></span>**Behavior:** The Dira stays at the edge of the storm and lets her harpies work. She names the one they came for, and turns Return on whoever's magic stands in their way. She fights only when something reaches her, and when the one she sent for is taken, she goes.
+
+---
+
 ## Giants — Behemoth (Stone)
 
 Giants are Primordial Behemoths — massive beings of stone and earth given humanoid form. They are slow, ancient, and devastatingly strong. Connected to Stone magic.
@@ -311,7 +465,7 @@ Giants are Primordial Behemoths — massive beings of stone and earth given huma
 
 *Division 6, Tier 3, Champion. 2×1 Primordial Behemoth (Stone).*
 
-<span id="attributes_5"></span>**Attributes:**
+<span id="attributes_7"></span>**Attributes:**
 
 | STR | AGI | PHY | END | INT | WIS | CHA | PER |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -336,11 +490,11 @@ Giants are Primordial Behemoths — massive beings of stone and earth given huma
 | Footprint | 2×1 (2 sq) |
 | Reach | 10 ft |
 
-<span id="passive_6"></span>**Passive:**
+<span id="passive_9"></span>**Passive:**
 
 <span id="behemoth"></span>***Behemoth (Stone)*** *(Classification, no slot).* Immune to Stone damage. Impotence on trials vs Sky damage. Connected to Stone magic. *(Classification package.)*
 
-<span id="abilities_4"></span>**Abilities:**
+<span id="abilities_6"></span>**Abilities:**
 
 <span id="grab"></span>***Grab*** *(1 AP, Action. Ability slot 1).* The ogre attempts to grab a creature within reach. The target must succeed on a STR trial [7] or advance [Restricted](../core/conditions.md#restricted "Strength trial to resist. Grappling, binding, entanglement, or physical constraint. Tiers compound. T1 — Grappled: Cannot move. Penalty -1 to physical rolls. T2 — Pinned: Cannot move. Penalty -2 to physical rolls. Inferiority on attack and defense rolls. T3 — Restrained: Cannot move or take any actions except attempts to resist. Considered Helpless. Can maintain concentration. Can cast spells without somatic components (+1 magan).") by 1 tier. Restricted does not deteriorate while held. The hold ends if the ogre dies or goes [Catatonic](../core/conditions.md#catatonic "Cannot cast spells, cannot speak, cannot concentrate (automatically loses active concentration). Auto-fail mental attribute trials. Physical body unaffected."). Once per turn, the target can spend 1 AP on a STR trial [7] to break free; on success, the hold drops by 1 tier. An adjacent ally can spend 1 AP on its own turn to make the same trial for it. While grabbing, the ogre cannot make club attacks (one hand occupied).
 
@@ -354,7 +508,7 @@ Giants are Primordial Behemoths — massive beings of stone and earth given huma
 
 *Division 8, Tier 3, Epic. 3×2 Primordial Behemoth (Stone).*
 
-<span id="attributes_6"></span>**Attributes:**
+<span id="attributes_8"></span>**Attributes:**
 
 | STR | AGI | PHY | END | INT | WIS | CHA | PER |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -374,11 +528,11 @@ Giants are Primordial Behemoths — massive beings of stone and earth given huma
 | Footprint | 3×2 (6 sq) |
 | Reach | 15 ft |
 
-<span id="passive_7"></span>**Passive:**
+<span id="passive_10"></span>**Passive:**
 
 <span id="behemoth_1"></span>***Behemoth (Stone)*** *(Classification, no slot).* Immune to Stone damage. Impotence on trials vs Sky damage. Connected to Stone magic. *(Classification package.)*
 
-<span id="abilities_5"></span>**Abilities:**
+<span id="abilities_7"></span>**Abilities:**
 
 <span id="stomp"></span>***Stomp*** *(2 AP, Action. Ability slot 1).* The Bergrisar slams a foot down, fracturing the ground. All creatures within 20 feet must succeed on an AGI trial [9] or be knocked prone.
 
@@ -401,7 +555,7 @@ Giants are Primordial Behemoths — massive beings of stone and earth given huma
 
 *Division 8, Tier 3, Epic. 2×2 Primordial Behemoth (Stone).*
 
-<span id="attributes_7"></span>**Attributes:**
+<span id="attributes_9"></span>**Attributes:**
 
 | STR | AGI | PHY | END | INT | WIS | CHA | PER |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -424,7 +578,7 @@ Giants are Primordial Behemoths — massive beings of stone and earth given huma
 | Footprint | 2×2 (4 sq) |
 | Reach | 10 ft |
 
-<span id="passive_8"></span>**Passive:**
+<span id="passive_11"></span>**Passive:**
 
 <span id="behemoth_2"></span>***Behemoth (Stone)*** *(Classification, no slot).* Immune to Stone damage. Impotence on trials vs Sky damage. Connected to Stone magic. *(Classification package.)*
 
@@ -432,7 +586,7 @@ Giants are Primordial Behemoths — massive beings of stone and earth given huma
 
 <span id="giants-grip"></span>***Giant's Grip*** *(Passive. Ability slot 6).* The Ettin wields Versatile weapons in one hand at their two-handed speed (Moderate), without the two-handed step. Its other hand stays free to hurl rocks.
 
-<span id="abilities_6"></span>**Abilities:**
+<span id="abilities_8"></span>**Abilities:**
 
 <span id="bash"></span>***Bash*** *(1 AP, Attack. Ability slot 3).* The Ettin makes a club attack with Inferiority. If damage is dealt, the target must succeed on a PER trial [9] or advance [Impaired](../core/conditions.md#impaired "Perception trial to resist. Stunning, disorientation, or delayed reflexes. Impaired from a failed Startle trial feeds into this chain. Tiers compound from T1 to T2; T3 transforms to total shutdown. T1 — Dazed: Penalty -1 to all rolls. Must act in Slow phase. T2 — Stunned: Penalty -2 to all rolls. Inferiority on attack rolls, defense rolls, and spell damage rolls. Must act in Slow phase. T3 — Paralyzed: Cannot take any actions. Considered Helpless and Catatonic. The creature is aware of its surroundings but unable to act or respond.") by 1 tier. It cannot target a creature more than one size larger than itself.
 

@@ -35,7 +35,7 @@ Dominance moves each die one step to the right. Impotence moves each die one ste
 <span id="die-pools"></span>**Die Pools.** Each entry on the chart is a die pool; 1d8 is a pool of one die, 2d6 is a pool of two. Effects treat each pool as a unit.
 
 - <span id="replacing"></span>**Replacing.** An effect that replaces a die replaces one whole pool, and only a pool lower on the chart than the replacement. Properties tied to the replaced pool, such as a two-handed weapon's extra die, apply to the new pool.
-- <span id="adding"></span>**Adding.** An effect that adds a die adds one die of the pool's own type. A two-handed weapon with a 2d6 pool rolls 3d6 and drops the lowest.
+- <span id="adding"></span>**Adding.** An effect that adds a die adds one die of the pool's own type. A two-handed weapon with a 2d6 pool rolls 3d6 and drops the lowest die before any dice explode.
 
 ### Tiers and Levels
 
