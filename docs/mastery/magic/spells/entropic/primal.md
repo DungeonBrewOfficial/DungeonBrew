@@ -10,7 +10,7 @@ generated_by: tools/sync_mastery.py
 
 | | | | |
 |:---|:---|:---|:---|
-| **Reach** | Self | **Scale** | 1 |
+| **Reach** | Touch | **Scale** | 1 |
 | **Duration** | Short | **Concentration** | Yes |
 | **Components** | F, S, V | **Effect** | Protection vs mundane damage |
 | **Resistance** | N/A (self) | | |
@@ -316,7 +316,7 @@ You seize control of living plants within 30 feet and reshape them within their 
 
 | | | | |
 |:---|:---|:---|:---|
-| **Reach** | Self | **Scale** | 1 |
+| **Reach** | Touch | **Scale** | 1 |
 | **Duration** | Short | **Concentration** | Yes |
 | **Components** | F, S, V | **Effect** | Detection (plants and fungi) |
 | **Resistance** | N/A (self) | | |
@@ -333,7 +333,7 @@ You attune your senses to plant life and fungi for the encounter. You perceive p
 
 | | | | |
 |:---|:---|:---|:---|
-| **Reach** | Self | **Scale** | 1 |
+| **Reach** | Touch | **Scale** | 1 |
 | **Duration** | Short | **Concentration** | Yes |
 | **Components** | F, S, V | **Effect** | Polymorph (self into beast form) |
 | **Resistance** | N/A (self) | | |
@@ -384,7 +384,7 @@ You hurl a bolt of living matter at a creature within 30 feet. The target makes 
 
 | | | | |
 |:---|:---|:---|:---|
-| **Reach** | Self | **Scale** | 1 |
+| **Reach** | Touch | **Scale** | 1 |
 | **Duration** | Short | **Concentration** | Yes |
 | **Components** | F, S, V | **Damage** | Mastery Level primal (aura) |
 | **Resistance** | N/A (self) | | |

@@ -44,7 +44,7 @@ Creatures gain no benefit from flanking you while you are not [Helpless](../core
 
 ### Watchful Eye
 
-You can use your Perception tier to modify armor resistance instead of Agility while not [Helpless](../core/conditions.md#helpless "Cannot make defense rolls. Lose Agility contribution to armor resistance. Ranged attacks auto-hit. Auto-fail Agility and Physique trials. A creature that is also Catatonic auto-fails Strength trials."). If you are already using Agility, you gain +2 to armor resistance instead.
+In light or medium armor, while not [Helpless](../core/conditions.md#helpless "Cannot make defense rolls. Lose Agility contribution to armor resistance. Ranged attacks auto-hit. Auto-fail Agility and Physique trials. A creature that is also Catatonic auto-fails Strength trials."), you can use your Perception tier for armor resistance in place of your Agility tier, or gain +2 to armor resistance, whichever is better.
 
 <span id="expert-awareness-ability"></span>**Expert: Awareness Ability**
 Choose one of the remaining Awareness Abilities you have not yet selected.

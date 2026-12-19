@@ -146,7 +146,7 @@ You hurl a bolt of freezing water that flash-freezes on impact. The target makes
 
 | | | | |
 |:---|:---|:---|:---|
-| **Reach** | Self | **Scale** | 1 |
+| **Reach** | Touch | **Scale** | 1 |
 | **Duration** | Short | **Concentration** | Yes |
 | **Components** | F, S, V | **Damage** | Mastery Level sea (aura) |
 | **Resistance** | N/A (self) | | |
@@ -265,7 +265,7 @@ You crash a freezing wave down on a 3 × 3 block at a point within line of sight
 
 | | | | |
 |:---|:---|:---|:---|
-| **Reach** | Self | **Scale** | 1 |
+| **Reach** | Touch | **Scale** | 1 |
 | **Duration** | Short | **Concentration** | Yes |
 | **Components** | F, S, V | **Effect** | Protection vs mundane damage |
 | **Resistance** | N/A (self) | | |
@@ -316,7 +316,7 @@ You touch a creature and ward it against sea damage for the encounter. The ward 
 
 | | | | |
 |:---|:---|:---|:---|
-| **Reach** | Self | **Scale** | 1 |
+| **Reach** | Touch | **Scale** | 1 |
 | **Duration** | Short | **Concentration** | Yes |
 | **Components** | F, S, V | **Effect** | Detection (water, moisture, sea magic) |
 | **Resistance** | N/A (self) | | |

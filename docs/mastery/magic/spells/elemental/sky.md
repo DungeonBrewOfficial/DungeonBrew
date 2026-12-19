@@ -146,7 +146,7 @@ You hurl a bolt of lightning at a creature within line of sight, 30 feet. The ta
 
 | | | | |
 |:---|:---|:---|:---|
-| **Reach** | Self | **Scale** | 1 |
+| **Reach** | Touch | **Scale** | 1 |
 | **Duration** | Short | **Concentration** | Yes |
 | **Components** | F, S, V | **Effect** | Detection (air, weather, sky magic) |
 | **Resistance** | N/A (self) | | |
@@ -197,7 +197,7 @@ You touch a creature and let the air bear its weight for half the adventuring da
 
 | | | | |
 |:---|:---|:---|:---|
-| **Reach** | Self | **Scale** | 1 |
+| **Reach** | Touch | **Scale** | 1 |
 | **Duration** | Short | **Concentration** | Yes |
 | **Components** | F, S, V | **Damage** | Mastery Level sky (aura) |
 | **Resistance** | N/A (self) | | |
@@ -367,7 +367,7 @@ You conjure a wall of roaring wind at a point within 30 feet, 2 squares long and
 
 | | | | |
 |:---|:---|:---|:---|
-| **Reach** | Self | **Scale** | 1 |
+| **Reach** | Touch | **Scale** | 1 |
 | **Duration** | Short | **Concentration** | Yes |
 | **Components** | F, S, V | **Effect** | Protection vs mundane damage |
 | **Resistance** | N/A (self) | | |

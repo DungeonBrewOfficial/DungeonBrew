@@ -299,7 +299,7 @@ You hurl a bolt of fire that ignites on impact. The target makes an Agility tria
 
 | | | | |
 |:---|:---|:---|:---|
-| **Reach** | Self | **Scale** | 1 |
+| **Reach** | Touch | **Scale** | 1 |
 | **Duration** | Short | **Concentration** | Yes |
 | **Components** | F, S, V | **Effect** | Detection (heat, fire magic) |
 | **Resistance** | N/A (self) | | |
@@ -316,7 +316,7 @@ You attune your senses to heat and active fire magic for the encounter. You perc
 
 | | | | |
 |:---|:---|:---|:---|
-| **Reach** | Self | **Scale** | 1 |
+| **Reach** | Touch | **Scale** | 1 |
 | **Duration** | Short | **Concentration** | Yes |
 | **Components** | F, S, V | **Damage** | Mastery Level fire (aura) |
 | **Resistance** | N/A (self) | | |

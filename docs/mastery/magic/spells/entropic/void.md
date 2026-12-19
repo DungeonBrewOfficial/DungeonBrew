@@ -231,7 +231,7 @@ You evoke a thought, image, or sensation from your own mind and place it into th
 
 | | | | |
 |:---|:---|:---|:---|
-| **Reach** | Self | **Scale** | 1 |
+| **Reach** | Touch | **Scale** | 1 |
 | **Duration** | Short | **Concentration** | Yes |
 | **Components** | F, S, V | **Effect** | Detection (Morphon creatures) |
 | **Resistance** | N/A (self) | | |
@@ -299,7 +299,7 @@ You touch a Void-connected creature and draw its mind back toward what it was th
 
 | | | | |
 |:---|:---|:---|:---|
-| **Reach** | Self | **Scale** | 1 |
+| **Reach** | Touch | **Scale** | 1 |
 | **Duration** | Short | **Concentration** | Yes |
 | **Components** | F, S, V | **Effect** | Polymorph (self into Morphon form) |
 | **Resistance** | N/A (self) | | |
@@ -435,7 +435,7 @@ You manifest a burst of void energy at a point within 100 feet, engulfing a 3 ×
 
 | | | | |
 |:---|:---|:---|:---|
-| **Reach** | Self | **Scale** | 1 |
+| **Reach** | Touch | **Scale** | 1 |
 | **Duration** | Short | **Concentration** | Yes |
 | **Components** | F, S, V | **Damage** | Mastery Level void (aura) |
 | **Resistance** | N/A (self) | | |

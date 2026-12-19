@@ -78,7 +78,7 @@ You create a wall of interlocking bone and horn at a point within 30 feet, 2 squ
 
 | | | | |
 |:---|:---|:---|:---|
-| **Reach** | Self | **Scale** | 1 |
+| **Reach** | Touch | **Scale** | 1 |
 | **Duration** | Short | **Concentration** | Yes |
 | **Components** | F, S, V | **Effect** | Protection vs mundane damage |
 | **Resistance** | N/A (self) | | |
@@ -112,7 +112,7 @@ You unleash a burst of choking ash and corpse dust at a point within 100 feet, e
 
 | | | | |
 |:---|:---|:---|:---|
-| **Reach** | Self | **Scale** | 1 |
+| **Reach** | Touch | **Scale** | 1 |
 | **Duration** | Short | **Concentration** | Yes |
 | **Components** | F, S, V | **Damage** | Mastery Level profane (aura) |
 | **Resistance** | N/A (self) | | |
@@ -350,7 +350,7 @@ You touch an object of dead organic material (wood, bone, horn, leather, or clot
 
 | | | | |
 |:---|:---|:---|:---|
-| **Reach** | Self | **Scale** | 1 |
+| **Reach** | Touch | **Scale** | 1 |
 | **Duration** | Short | **Concentration** | Yes |
 | **Components** | F, S, V | **Effect** | Detection (undead, corpses, death magic) |
 | **Resistance** | N/A (self) | | |
@@ -367,7 +367,7 @@ You attune your senses to death and its traces for the encounter. You perceive u
 
 | | | | |
 |:---|:---|:---|:---|
-| **Reach** | Self | **Scale** | 1 |
+| **Reach** | Touch | **Scale** | 1 |
 | **Duration** | Short | **Concentration** | Yes |
 | **Components** | F, S, V | **Effect** | Polymorph (self into undead form) |
 | **Resistance** | N/A (self) | | |

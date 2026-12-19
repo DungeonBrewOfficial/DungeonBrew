@@ -12,6 +12,8 @@ Stealth pairs with different attributes depending on the task: Physique for snea
 
 <span id="stealth-mastery-dc"></span>**Stealth Mastery DC:** Stealth mastery level + Physique tier - Worn Armor and Shield Encumbrance. When you are [Concealed](../core/conditions.md#concealed "Perception trial to detect. Concealed measures how well others know where a creature is. It comes from two kinds of source: Tiers: Obscured, Shrouded, Hidden.") through Sneaking or Vanish, Perception trials to search for you are against this DC.
 
+At Untrained, you gain both Stealth disciplines, Sneaking and Disguise, along with Opportunist. At Basic and Expert, you choose one Stealth Ability, and at Skilled and Master, one Opportunist Ability. At Grand Master, you gain the last of each.
+
 ## Mastery Progression
 
 <span id="untrained-opportunist-sneaking-disguise"></span>**Untrained: Opportunist + Sneaking + Disguise**

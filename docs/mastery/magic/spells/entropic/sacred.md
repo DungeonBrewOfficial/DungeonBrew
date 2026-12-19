@@ -146,7 +146,7 @@ You touch a creature and grant it sacred focus for the encounter. The target adv
 
 | | | | |
 |:---|:---|:---|:---|
-| **Reach** | Self | **Scale** | 1 |
+| **Reach** | Touch | **Scale** | 1 |
 | **Duration** | Short | **Concentration** | Yes |
 | **Components** | F, S, V | **Effect** | Protection vs mundane damage |
 | **Resistance** | N/A (self) | | |
@@ -333,7 +333,7 @@ You release a detonation of sacred energy at a point within 100 feet, engulfing 
 
 | | | | |
 |:---|:---|:---|:---|
-| **Reach** | Self | **Scale** | 1 |
+| **Reach** | Touch | **Scale** | 1 |
 | **Duration** | Short | **Concentration** | Yes |
 | **Components** | F, S, V | **Damage** | Mastery Level sacred (aura) |
 | **Resistance** | N/A (self) | | |
@@ -418,7 +418,7 @@ You send a scouring wave of sacred force across a 4 × 4 block at a point within
 
 | | | | |
 |:---|:---|:---|:---|
-| **Reach** | Self | **Scale** | 1 |
+| **Reach** | Touch | **Scale** | 1 |
 | **Duration** | Short | **Concentration** | Yes |
 | **Components** | F, S, V | **Effect** | Detection (living creatures) |
 | **Resistance** | N/A (self) | | |
