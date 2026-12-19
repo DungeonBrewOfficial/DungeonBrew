@@ -83,7 +83,7 @@ Maneuvers gained from mastery in this style are only usable while wielding a wea
 
 <span id="two-handed-weapon-style"></span>**Two-Handed Weapon Style**. The two-handed weapon style requires that you wield only one weapon in two hands. The weapon can be Versatile Two-Handed or Two-Handed.
 
-* When rolling weapon dice for a two-handed weapon attack, roll one additional die of the same type and drop the lowest result.
+* When rolling weapon dice for a two-handed weapon attack, roll one additional die of the same type and drop the lowest die before any dice explode. Only the dice you keep can explode.
 
 Maneuvers gained from mastery in this style are only usable while wielding a weapon as described.
 
@@ -116,7 +116,7 @@ You can only use one maneuver per action unless the maneuver specifically states
 
 <span id="borrowed-maneuvers"></span>**Borrowed Maneuvers**: When a weapon's properties name a maneuver from another weapon type (such as *[Hook](type-maneuvers.md#hook)* on a Khopesh), you can use that maneuver with that weapon. Use your mastery in the weapon's own type to meet the maneuver's mastery requirement.
 
-<span id="style"></span>**Style**: Some maneuvers require specific weapon styles (single weapon, weapon and shield, two-handed). You can change styles during combat by drawing/stowing equipment.
+<span id="style"></span>**Style**: Some maneuvers require specific weapon styles (single weapon, weapon and shield, two-handed). Each attack uses one style, set by the weapon you attack with. You can throw a one-handed weapon with anything held in your other hand, such as a shield, a second weapon, or a two-handed weapon you are holding but not wielding. The throw is a Ranged style attack and uses Ranged style maneuvers and benefits. You can change styles during combat by drawing/stowing equipment.
 
 ### Maneuver Triggers
 
