@@ -146,7 +146,7 @@ You cause the ground across a 3 × 3 block at a point within line of sight, 100 
 
 | | | | |
 |:---|:---|:---|:---|
-| **Reach** | Self | **Scale** | 1 |
+| **Reach** | Touch | **Scale** | 1 |
 | **Duration** | Short | **Concentration** | Yes |
 | **Components** | F, S, V | **Damage** | Mastery Level stone (aura) |
 | **Resistance** | N/A (self) | | |
@@ -265,7 +265,7 @@ You bring stone crashing down on a point within line of sight, battering a 5 × 
 
 | | | | |
 |:---|:---|:---|:---|
-| **Reach** | Self | **Scale** | 1 |
+| **Reach** | Touch | **Scale** | 1 |
 | **Duration** | Short | **Concentration** | Yes |
 | **Components** | F, S, V | **Effect** | Detection (metal, stone, structural integrity) |
 | **Resistance** | N/A (self) | | |
@@ -401,7 +401,7 @@ You touch a creature and ward it against stone damage for the encounter. The war
 
 | | | | |
 |:---|:---|:---|:---|
-| **Reach** | Self | **Scale** | 1 |
+| **Reach** | Touch | **Scale** | 1 |
 | **Duration** | Short | **Concentration** | Yes |
 | **Components** | F, S, V | **Effect** | Protection vs mundane damage |
 | **Resistance** | N/A (self) | | |
