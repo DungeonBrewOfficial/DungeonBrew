@@ -316,7 +316,7 @@ The Echo represents the pinnacle of humanoid Gaospod transformation, standing as
 <h3 class="statblock__section-title">Bonus Actions</h3>
 <div class="statblock__entry">
 <span class="entry-name">False Identity.</span>
-<p>The Wretch takes on the appearance of the humanoid it was before becoming a Gaospod, or it returns to its true form. It retains the memories and personality of that person, allowing it to convincingly mimic their behavior and speech. Its game statistics, other than its appearance, remain the same. Any equipment it is wearing or carrying isn't transformed.</p>
+<p>The Wretch takes on the appearance of the humanoid it was before becoming a Gaospod, or it returns to its true form. It retains the memories and personality of that person, allowing it to convincingly mimic their behavior and speech. Its game statistics, other than its appearance, remain the same. Any equipment it is wearing is transformed with it. It reverts to its true form if it dies.</p>
 </div>
 </div>
 </section>
@@ -602,7 +602,7 @@ ___
 </div>
 <div class="statblock__entry">
 <span class="entry-name">Spider Climb.</span>
-<p>If Váttkorr fails a saving throw, it can choose to succeed instead.</p>
+<p>The echo can climb difficult surfaces, including along ceilings, without needing to make an ability check.</p>
 </div>
 <div class="statblock__entry">
 <span class="entry-name">Váttkorr's Rage.</span>
