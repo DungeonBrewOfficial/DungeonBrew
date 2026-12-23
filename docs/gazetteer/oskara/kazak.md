@@ -134,7 +134,7 @@ ___
 
 ### **Cities and Sites of Interest**
 
-The nation of Kazak occupies the temperate, forested hills of the northern Brotin Halm Fells. The landscape includes the expansive Harrowfen and the old-growth Grimholt Wood. The nation's western border is coastal, meeting the Blavatn Haf Sea, while its eastern border is a heavily fortified frontier with Gane. Dwergar civilization is centered on its capital, Azare Kazak, a hub of industry and law.
+The nation of Kazak occupies the temperate, forested hills of the northern Brotin Halm Fells. The landscape includes the expansive Harrowfen and the old-growth Grimholt Wood. The nation's western border is coastal, meeting the Blavatn Haf Sea, while its eastern border is a heavily fortified frontier with Gane. To the north, past Grimholt Wood and the Harrowfen, a long border with Ibunor runs through country that is mostly wilderness. Dwergar civilization is centered on its capital, Azare Kazak, a hub of industry and law.
 
 #### **_Azare Kazak_**
 

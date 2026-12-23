@@ -100,7 +100,7 @@ ___
 
 - **The Ganic Rebellion.** Resistance in Gane continues to fester despite Ibunor's efforts to crush it. While no single leader unites the rebels, ogre warbands launch ambushes, sabotage supply lines, and harass imperial forces. The Gudari maintains a firm presence in the region, but the longer the rebellion drags on, the more it strains the empire's resources. For now, the war remains one of attrition, but should the Ogres ever rally under a single banner, Ibunor's hold on Gane could be at risk.
 
-- **The War in Keld.** Ibunor's northern frontier is a frozen battlefield. The Long March into Keld was meant to secure new territory, but the campaign has dragged on, with fierce Powrie resistance making every inch of progress costly. The harsh terrain and brutal winters have broken many soldiers, and the Gudari continues to throw resources into a war that has yet to yield true victory. The Ibunese see Keld as a land ripe for conquest, but the longer they remain, the clearer it becomes that the Powries will not break easily.
+- **The War in Keld.** Ibunor's northern frontier is a frozen battlefield. The Long March of 641–648 BTA, which threw Ganic conscripts against Keld at terrible cost, was meant to secure new territory. It failed, and the war it began has dragged on ever since, with fierce Powrie resistance making every inch of progress costly. The harsh terrain and brutal winters have broken many soldiers, and the Gudari continues to throw resources into a war that has yet to yield true victory. The Ibunese see Keld as a land ripe for conquest, but the longer they remain, the clearer it becomes that the Powries will not break easily.
 
 - **Industrial Unrest.** Ibunor's rapid industrial expansion has come at a cost. Factory workers toil in brutal conditions, miners dig ever deeper, and entire regions are reshaped to fuel the empire's war machine. Strikes, sabotage, and riots are growing concerns, particularly in the industrial centers controlled by the Batzarra. The empire relies on its industries to maintain its dominance, and if discontent spreads, it could threaten Ibunor's strength as surely as any war.
 
@@ -136,7 +136,7 @@ ___
 
 ### **Cities and Sites of Interest**
 
-Ibunor is a vast empire shaped by its waterways, industrial centers, and military strongholds. The capital, Ibunor, stands as the beating heart of its power, while fortified cities and ports ensure control over conquered lands. Though the empire thrives on order and expansion, remnants of its past gods and forgotten histories linger in its borders.
+Ibunor is a vast empire shaped by its waterways, industrial centers, and military strongholds. The capital, Ibunor, stands as the beating heart of its power, while fortified cities and ports ensure control over conquered lands. Beyond the South Brine, a long and mostly untamed border divides the empire from Kazak. Though the empire thrives on order and expansion, remnants of its past gods and forgotten histories linger in its borders.
 
 #### **_Ibunor_**
 

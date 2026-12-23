@@ -7,10 +7,10 @@ The peoples of Dheghom are inheritors, their lives defined by the crumbling monu
 | **Broman** | Cyclopian | Baleros | Baleran | Ostiros |
 | | Fomorian | Khunland | Khunish | Gizar |
 | | Kapre | Gialar | Gialaran | Thuon |
-| | Ogre | Gane | Ganite | Brisgar |
+| | Ogre | Gane | Ganic | Brisgar |
 | | Oni | Kimara | Kimaran | Narai |
 | **Floran** | Ellyllon | Tytherin | Tythish | Alany |
-| | Lutin | Acadiana | Acadien | Keolarus |
+| | Lutin | Acadiana | Acadian | Keolarus |
 | | Tengu | Sharasa | Sharasan | Teshi |
 | | Tonttu | Tuinleas | Tuinlean | Tutbuton |
 | **Human** | Askaran | Askara | Askaran | Jarah |
