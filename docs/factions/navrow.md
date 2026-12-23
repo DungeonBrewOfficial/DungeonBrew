@@ -133,7 +133,7 @@ Navrow's people live by instinct and opportunity, thriving where others see chao
 | 2 | **Bohdan Shevchenko.** A Saboteur in Marcia, planting explosives in warehouses and on ships to destabilize competing factions. |
 | 3 | **Miren Gorostiaga.** A Shipwright in Ostiros, constructing vessels designed to outrun Navtog patrols. |
 | 4 | **Hiroyuki Tanaka.** A black market merchant in Kimara who controls a vast network of informants and smuggles rare artifacts from rival factions. |
-| 5 | **Matthieu Beaumont.** A Quartermaster in Ganite ports, ensuring smuggling ships are well-supplied and evade local law enforcement. |
+| 5 | **Matthieu Beaumont.** A Quartermaster in Ganic ports, ensuring smuggling ships are well-supplied and evade local law enforcement. |
 | 6 | **Aiora Errekalde.** A Navigator in Ibunor, charting secret routes through the North Brine and ensuring safe passage for contraband. |
 
 

@@ -82,7 +82,7 @@ The PCs may have questions, but after they agree, Brennek pushes a scrap of pape
 
 After they agree, with or without further questions, he will continue:
 
-> *"Good. Details are this: The train left the Ibunor-Kazak border three days ago. Among other goods were six 55-lb casks of weapons-grade black powder escorted by a half-dozen Ironclads and one Quarterman's seal: mine. The train arrived with no black powder and no Ironclads."*
+> *"Good. Details are this: The train left the Ibunor-Kazak border five days ago. Among other goods were six 55-lb casks of weapons-grade black powder escorted by a half-dozen Ironclads and one Quarterman's seal: mine. The train arrived with no black powder and no Ironclads."*
 >
 > *"I started trying to track the shipment, but I picked up Zaharmak burnwork on the train at the depot and knew I needed to pull in…help. I am not inclined to think those radicals would leave a Colderyn engine intact. I think it's a curtain."*
 >
@@ -114,7 +114,7 @@ During the conversation, characters may make the following checks:
 If the players ask questions, Brennek provides limited information:
 
 ***About the route?***  
-*"Standard western spur line. Departed Ibunor-Kazak border three days ago, scheduled stops at three water refill stations after crossing the border before the main depot. Nothing unusual about the route."*
+*"Standard western spur line. Departed Ibunor-Kazak border five days ago, scheduled stops at the last three water refill stations before the main depot. Nothing unusual about the route."*
 
 ***About the Ironclads?***  
 *"Ironclads are the official mercenaries hired by Colderyn to protect the company's interests. These were hired to escort the goods. Not mine - assigned from another sector. No discipline reports I could find."*

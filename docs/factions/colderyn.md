@@ -11,7 +11,7 @@
 
     *~Godric Wyrmhelm*
 	
-Colderyn is a coalition of mining clans and forge lords that defines industrial power in Kazak and beyond. From Azare Kazak, they control the coal, iron, and other resources that fuel the industrialized nations of Dheghom. Governed by the Council of Guilds and led by the Guildmaster of the Forge, Hereward Dunsmore, Colderyn thrives on monopolizing resources, crushing independent miners, and enforcing its dominance with mercenaries and economic subjugation. Their reach extends to every industrialized nation, making them indispensable, while simultaneously earning the resentment of those they exploit.
+Colderyn is a coalition of mining clans and forge lords that defines industrial power in Kazak and beyond. From Azare Kazak, they control the coal, iron, and other resources that fuel the industrialized nations of Dheghom. Governed by the Council of Guilds and led by the High Warden, Hereward Dunsmore, Colderyn thrives on monopolizing resources, crushing independent miners, and enforcing its dominance with mercenaries and economic subjugation. Their reach extends to every industrialized nation, making them indispensable, while simultaneously earning the resentment of those they exploit.
 
 Founded in 539 BTA, shortly before the adoption of Black Powder by Kazak and Korath, Colderyn began as a coalition of coal miners. As demand for coal and steel surged, the faction consolidated into a powerful coalition to ensure control over these vital resources. Azare Kazak became the epicenter of industrial resources, its mines and forges feeding the machinery of war and expansion. But while Colderyn's dominance is undisputed, it is far from secure. Rebellion festers in their mines, and fractures within the Council of Guilds threaten the unity that sustains their power. Whether Colderyn can maintain its iron grip or succumb to the pressures of dissent remains to be seen.
 
@@ -94,7 +94,7 @@ Colderyn's Guildmasters calculate profits in lives and labor, sacrificing everyt
 | 3 | **Hrothgar Fenrir.** A Smith in Kizar Korath who exports mining tools to Colderyn. |
 | 4 | **Lauri Tuhkalampi.** A Tuinlean Collier, indebted into working in the Colderyn coal pits. |
 | 5 | **Amaia Olatzaga.** An Assayer in Kavesk who ensures exports meet quality standards. |
-| 6 | **Camille Fournier.** A Ganite ironmine Foreman, known for her efficient dispute resolutions. |
+| 6 | **Camille Fournier.** A Ganic ironmine Foreman, known for her efficient dispute resolutions. |
 
 </div>
 
